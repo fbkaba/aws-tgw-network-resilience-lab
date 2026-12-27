@@ -1,0 +1,20 @@
+**/.terraform/*
+*.tfstate*
+*.tfplan
+*.tfvars
+*.tfvars.json
+.env
+*.pem
+*.key
+crash.log
+.DS_Store
+evidence/raw/
+
+# Additional security exclusions
+.env.*
+.aws/
+*.log
+*.pcap
+*.pcapng
+*.tfstate.backup
+evidence/private/
