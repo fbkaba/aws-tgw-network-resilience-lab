@@ -7,6 +7,47 @@ The project uses Semantic Versioning as a release convention.
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-28
+
+### Added
+
+- Seven project-created educational diagrams covering:
+  - AWS Transit Gateway reference architecture.
+  - Baseline connectivity and network segmentation.
+  - Missing return path troubleshooting.
+  - Longest prefix match and blackhole routing.
+  - Unintended route propagation.
+  - Security group failure and Terraform recovery.
+  - Network Resilience Learning Loop.
+- Editable Draw.io sources, scalable SVG illustrations
+  and high-resolution PNG images.
+- Python-based diagram generation for local reproducibility.
+- Dedicated Visual Learning Guide.
+- Diagram regeneration and validation instructions.
+
+### Changed
+
+- Enhanced the main README with architecture,
+  connectivity and troubleshooting illustrations.
+- Improved visual explanations of experimental findings.
+- Clarified the distinction between observed packet
+  behavior and inferred network behavior.
+
+### Validated
+
+- Seven diagrams across three graphical formats.
+- Fourteen successful XML structure validations.
+- Twenty-one identical SHA-256 checksums across
+  successive generations in the reference environment.
+- Thirty-five local Markdown link checks passed.
+- Experimental Terraform and Bash source logic preserved.
+
+### Experimental reference
+
+The illustrations document the live AWS experiments
+recorded in v0.2.0. No additional AWS deployment was
+required for this release.
+
 ## [0.2.0] - 2026-12-28
 
 ### Added
@@ -106,3 +147,5 @@ not a completed experimental release.
 [0.1.0]: https://github.com/fbkaba/aws-tgw-network-resilience-lab/tree/v0.1.0
 
 [0.2.0]: https://github.com/fbkaba/aws-tgw-network-resilience-lab/compare/v0.1.0...v0.2.0
+
+[0.3.0]: https://github.com/fbkaba/aws-tgw-network-resilience-lab/compare/v0.2.0...v0.3.0

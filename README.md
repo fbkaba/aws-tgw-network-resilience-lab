@@ -850,3 +850,31 @@ resources for the AWS community.
 ---
 
 **Build it. Break it. Understand it. Share it.**
+
+## Visual Learning Guide
+
+Seven project-created illustrations explain the architecture,
+routing decisions, controlled failures and recovery methodology.
+
+### Reference Architecture
+
+![AWS Transit Gateway Reference Architecture](diagrams/svg/01-reference-architecture.svg)
+
+### Connectivity with Boundaries
+
+![Baseline Connectivity Matrix](diagrams/svg/02-baseline-traffic-flow.svg)
+
+### The Network Resilience Learning Loop
+
+![Network Resilience Learning Loop](diagrams/svg/07-network-resilience-learning-loop.svg)
+
+The learning loop emphasizes evidence before assumptions
+and validates both permitted and prohibited traffic.
+
+Explore the complete [Visual Learning Guide](diagrams/README.md).
+
+All seven illustrations are available as editable Draw.io
+sources, scalable SVG files and high-resolution PNG images.
+
+The diagrams can be regenerated locally without AWS
+credentials or deployed cloud infrastructure.
